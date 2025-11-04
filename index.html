@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vertical Foldable Shoe Organizer - SimpleTech</title>
+    <meta name="description" content="Rak sepatu lipat vertikal hemat tempat untuk menyimpan koleksi sepatu lebih rapi dan teratur. Desain bertingkat ke atas, bisa dilipat, dan mudah dipindahkan.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Feather Icons -->
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#E4CCBF',
+                        secondary: '#80792D',
+                        accent: '#814F16',
+                        dark: '#683506',
+                        light: '#ffffff'
+                    },
+                    fontFamily: {
+                        'heading': ['Poppins', 'sans-serif'],
+                        'body': ['Roboto', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org/",
+        "@type": "Product",
+        "name": "Vertical Foldable Shoe Organizer",
+        "image": "https://ae01.alicdn.com/kf/S9d1d9ef80c274715acece1019044108aw.jpg",
+        "description": "Rak sepatu lipat model vertikal yang hemat tempat untuk menyimpan koleksi sepatu lebih rapi dan teratur.",
+        "brand": {
+            "@type": "Brand",
+            "name": "SimpleTech"
+        },
+        "offers": {
+            "@type": "Offer",
+            "url": "https://your-domain.com",
+            "priceCurrency": "IDR",
+            "price": "169541",
+            "priceValidUntil": "2024-12-31",
+            "itemCondition": "https://schema.org/NewCondition",
+            "availability": "https://schema.org/InStock"
+        }
+    }
+    </script>
+</head>
+<body class="font-body bg-light text-dark">
+    <!-- Navigation -->
+    <custom-navbar></custom-navbar>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-primary/20 to-accent/10 overflow-hidden">
+        <div class="absolute inset-0 bg-black/20 z-0"></div>
+        <div class="absolute inset-0 bg-[url('https://ae01.alicdn.com/kf/S9d1d9ef80c274715acece1019044108aw.jpg')] bg-cover bg-center bg-no-repeat z-0"></div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="bg-white/80 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-2xl">
+                <h1 class="font-heading text-4xl md:text-6xl lg:text-7xl font-black mb-6 leading-tight">
+                <span class="text-accent">Hemat</span> Ruang,
+                <span class="text-secondary">Rapihkan</span> Koleksi Sepatu Anda
+            </h1>
+            
+            <p class="text-xl md:text-2xl mb-8 text-gray-700 max-w-4xl mx-auto">
+                Vertical Foldable Shoe Organizer - Solusi pintar untuk ruang terbatas. Muat banyak sepatu tanpa makan tempat!
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-accent line-through">Rp 339.082</div>
+                    <div class="text-4xl font-black text-secondary">Rp 169.541</div>
+                    <div class="text-sm text-green-600 font-medium">Hemat 50%!</div>
+                </div>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
+                <div class="bg-red-100 border border-red-300 rounded-full px-6 py-3">
+                    <span class="text-red-600 font-bold">⏰ WAKTU TERBATAS: Diskon 50%!</div>
+            </div>
+            
+            <button onclick="scrollToOrder()" class="bg-accent hover:bg-dark text-white font-bold py-4 px-8 rounded-full text-lg transition-all duration-300 transform hover:scale-105 shadow-lg">
+                <i data-feather="shopping-bag" class="inline mr-2"></i>
+                PESAN SEKARANG - HEMAT 50%
+            </button>
+            
+            <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
+                <div class="flex items-center justify-center gap-2">
+                    <i data-feather="truck" class="text-green-600"></i>
+                    <span>Gratis Ongkir</span>
+                </div>
+                <div class="flex items-center justify-center gap-2">
+                    <i data-feather="shield" class="text-blue-600"></i>
+                    <span>Garansi 1 Tahun</span>
+                </div>
+                <div class="flex items-center justify-center gap-2">
+                    <i data-feather="clock" class="text-orange-600"></i>
+                    <span>Pengiriman Cepat</span>
+                </div>
+                <div class="flex items-center justify-center gap-2">
+                    <i data-feather="rotate-ccw" class="text-purple-600"></i>
+                    <span>14 Hari Retur</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-gradient-to-b from-light to-primary/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-heading text-4xl md:text-5xl font-bold text-center mb-16">
+                Kenapa Pilih <span class="text-accent">Vertical Shoe Organizer</span>?
+            </h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center p-6 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300">
+                <div class="w-20 h-20 mx-auto mb-4 bg-primary/20 rounded-full flex items-center justify-center">
+                    <i data-feather="maximize-2" class="text-accent text-2xl"></i>
+                </div>
+                <h3 class="font-heading text-xl font-bold mb-2">Hemat Ruang Vertikal</h3>
+                <p class="text-gray-600">Desain ke atas memanfaatkan ruang vertikal, cocok untuk kamar kos dan apartemen sempit</p>
+            </div>
+            
+            <div class="text-center p-6 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300">
+                <div class="w-20 h-20 mx-auto mb-4 bg-primary/20 rounded-full flex items-center justify-center">
+                    <i data-feather="package" class="text-accent text-2xl"></i>
+                </div>
+                <h3 class="font-heading text-xl font-bold mb-2">Bisa Dilipat & Portable</h3>
+                <p class="text-gray-600">Lipat saat tidak digunakan, mudah disimpan dan dibawa kemana saja</p>
+            </div>
+            
+            <div class="text-center p-6 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300">
+                <div class="w-20 h-20 mx-auto mb-4 bg-primary/20 rounded-full flex items-center justify-center">
+                    <i data-feather="feather" class="text-accent text-2xl"></i>
+                </div>
+                <h3 class="font-heading text-xl font-bold mb-2">Material Ringan & Kokoh</h3>
+                <p class="text-gray-600">Terbuat dari material premium yang kuat namun ringan, mudah dibersihkan</p>
+            </div>
+            
+            <div class="text-center p-6 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300">
+                <div class="w-20 h-20 mx-auto mb-4 bg-primary/20 rounded-full flex items-center justify-center">
+                    <i data-feather="grid" class="text-accent text-2xl"></i>
+                </div>
+                <h3 class="font-heading text-xl font-bold mb-2">Muat Berbagai Jenis Sepatu</h3>
+                <p class="text-gray-600">Cocok untuk sneakers, heels, sandal, flat shoes - semua koleksi terorganisir</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-heading text-4xl md:text-5xl font-bold text-center mb-16">
+            <span class="text-accent">Galeri</span> Produk
+        </h2>
+        <div class="flex flex-col gap-6 max-w-2xl mx-auto">
+                <img src="https://ae01.alicdn.com/kf/S9d1d9ef80c274715acece1019044108aw.jpg" alt="Vertical Foldable Shoe Organizer" class="w-full rounded-xl shadow-md hover:shadow-lg transition-all duration-300 cursor-zoom-in" onclick="openLightbox(this.src)">
+                <img src="https://ae01.alicdn.com/kf/S6d1e161a485c4a66b0b9f7de0d15d93cD.jpg" alt="Rak sepatu terpasang" class="w-full rounded-xl shadow-md hover:shadow-lg transition-all duration-300 cursor-zoom-in" onclick="openLightbox(this.src)">
+                <img src="https://ae01.alicdn.com/kf/S4c8fb3fda5a048849e3bd185f11c90c2G.jpg" alt="Desain vertikal" class="w-full rounded-xl shadow-md hover:shadow-lg transition-all duration-300 cursor-zoom-in" onclick="openLightbox(this.src)">
+                <img src="https://ae01.alicdn.com/kf/S5652d95d9383492fb634695cd841e47ct.jpg" alt="Muat banyak sepatu" class="w-full rounded-xl shadow-md hover:shadow-lg transition-all duration-300 cursor-zoom-in" onclick="openLightbox(this.src)">
+                <img src="https://ae01.alicdn.com/kf/Sc318208a5f5d41689cc5eb14acf3adb2K.jpg" alt="Material kokoh" class="w-full rounded-xl shadow-md hover:shadow-lg transition-all duration-300 cursor-zoom-in" onclick="openLightbox(this.src)">
+                <img src="https://ae01.alicdn.com/kf/Scb2f0df5784d4741bb782c59b0d2c457a.jpg" alt="Easy to clean" class="w-full rounded-xl shadow-md hover:shadow-lg transition-all duration-300 cursor-zoom-in" onclick="openLightbox(this.src)">
+                <img src="https://ae01.alicdn.com/kf/Sd2f58e37c72b404b9420e1030921cc9cr.jpg" alt="Portable design" class="w-full rounded-xl shadow-md hover:shadow-lg transition-all duration-300 cursor-zoom-in" onclick="openLightbox(this.src)">
+                <img src="https://ae01.alicdn.com/kf/Sc3c2b26b903f486e87ba7eb19c11f783w.jpg" alt="Foldable feature" class="w-full rounded-xl shadow-md hover:shadow-lg transition-all duration-300 cursor-zoom-in" onclick="openLightbox(this.src)">
+            </div>
+</div>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order-section" class="py-20 bg-gradient-to-b from-primary/20 to-accent/10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white/90 backdrop-blur-lg rounded-3xl p-8 shadow-2xl">
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-center mb-8">
+                <span class="text-accent">Pesan Sekarang</span> & Dapatkan Diskon 50%!
+            </h2>
+            
+            <div class="text-center mb-8">
+                <div class="inline-flex items-center gap-4 bg-red-50 border border-red-200 rounded-full px-6 py-3">
+                    <i data-feather="clock" class="text-red-600"></i>
+                    <span class="text-red-600 font-bold">Penawaran Terbatas - Sisa 23 unit!</div>
+            </div>
+            
+            <!-- OrderOnline Form -->
+            <div class="ooef-custom">
+                <form class="orderonline-embed-form" data-username="nava" data-product-slug="vertical-foldable-shoe-organizer" data-product-id="6908f59f5190f2073a0d8fae" id="oo-embed-form-vertical-foldable-shoe-organizer-822" data-origin="orderonline">
+                <div class="ooef-loader">
+                    <style>
+                        .ooef-loader{visibility: hidden;opacity: 0;position: absolute;left: 0;right: 0;top: 0;bottom: 0;display: flex;justify-content: center;align-items: center;flex-direction: column;animation: ooLoadingIn 10s ease;-webkit-animation: ooLoadingIn 10s ease;animation-fill-mode: forwards;overflow: hidden}
+                        @keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}
+                        @-webkit-keyframes ooLoadingIn{0%{visibility: hidden;opacity: 0}20%{visibility: visible;opacity: 0}100%{visibility: visible;opacity: 1}}
+                        .ooef-loader>div,.ooef-loader>div:after{border-radius: 50%;width: 2.5rem;height: 2.5rem}
+                        .ooef-loader>div{font-size: 10px;position: relative;text-indent: -9999em;border: .25rem solid #f5f5f5;border-left: .25rem solid #55c4cf;-webkit-transform: translateZ(0);-ms-transform: translateZ(0);transform: translateZ(0);-webkit-animation: ooLoading 1.1s infinite linear;animation: ooLoading 1.1s infinite linear}
+                        .ooef-loader.error>div{border-left: .25rem solid #ff4500;animation-duration: 5s}
+                        @-webkit-keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}
+                        @keyframes ooLoading{0%{-webkit-transform: rotate(0);transform: rotate(0)}100%{-webkit-transform: rotate(360deg);transform: rotate(360deg)}}
+                    </style>
+                    <div aria-live="polite" role="status">
+                        <div>Loading...</div>
+                    </div>
+                </div>
+                </form>
+            </div>
+            
+            <div class="mt-8 text-center text-gray-600">
+                <p class="mb-4">✅ <strong>GARANSI 100% UANG KEMBALI</strong> jika produk tidak sesuai</p>
+                <p class="mb-4">🚚 <strong>GRATIS ONGKIR</strong> ke seluruh Indonesia</p>
+                <p>⏰ <strong>PENGIRIMAN CEPAT</strong> 1-3 hari sampai</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Lightbox Modal -->
+<div id="lightbox" class="fixed inset-0 bg-black/90 z-50 hidden items-center justify-center p-4">
+    <div class="relative max-w-4xl max-h-full">
+        <button onclick="closeLightbox()" class="absolute -top-12 right-0 text-white text-2xl hover:text-primary transition-colors">
+        <i data-feather="x"></i>
+    </button>
+    <img id="lightbox-img" src="" alt="" class="max-w-full max-h-full object-contain rounded-lg">
+</div>
+</div>
+
+<!-- Social Proof Popup Container -->
+<div id="social-proof-container"></div>
+
+<!-- Component Scripts -->
+<script src="components/navbar.js"></script>
+<script src="components/footer.js"></script>
+
+<!-- Main Script -->
+<script src="script.js"></script>
+
+<!-- OrderOnline Script -->
+<script>
+    if (typeof xLogError != 'function') {
+        var xLogError = function (error) {
+            var req = new XMLHttpRequest();
+            var payload = JSON.stringify({
+                url: document.location.href,
+                line: error.line,
+                stack: error.stack
+            });
+            var params = 'message=' + encodeURIComponent(error.name) + '&payload=' + encodeURIComponent(payload) + '&type=embed&level=error';
+            req.open('POST', 'https://api.orderonline.id/log', true);
+            req.setRequestHeader('Content-type', 'application/x-www-form-urlencoded');
+            req.send(params);
+        };
+    }
+    try {
+        if (typeof xEmbedScript != 'function') {
+            var xEmbedScript = function () {
+                !function(w, d, e, v, id, t, s) {
+                if (d.getElementById(id)) return;
+                t = d.createElement(e);
+                t.async = !0;
+                t.src = v;
+                t.id = id;
+                s = d.getElementsByTagName(e)[0];
+                s.parentNode.insertBefore(t, s);
+            }(window, document, 'script', 'https://cdn.orderonline.id/js/embed-v2-slim.min.js?v=8.0.4', 'oo-embed-js');
+            };
+        }
+        if (typeof xEmbedInit != 'function') {
+            var xEmbedInit = function (w, n) {
+                if (w.ooe) return;
+                n = w.ooe = function() {
+                    n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+                };
+                if (!w._ooe) w._ooe = n;
+                n.push = n;
+                n.loaded = !0;
+                n.version = '8.0.4';
+                n.queue = [];
+            };
+        }
+        xEmbedInit(window);
+        ooe('setup', 'redirect', 'https://nava.orderonline.id');
+        ooe('init', '5f119cd08dcbdb2737678706', '6908f59f5190f2073a0d8fae', '6908f59f5190f2073a0d8faf', 'oo-embed-form-vertical-foldable-shoe-organizer-822', {
+                    "mode": "page",
+                    "action": "Klik untuk pemesanan",
+                    "title": "Form Pemesanan",
+                    "triggerPixel": true,
+                    "triggerGtm": true
+                });
+        if (!window.jQuery) {
+            !function(w, d, e, v, id, t, s) {
+                if (d.getElementById(id)) return;
+                t = d.createElement(e);
+                t.async = !0;
+                t.src = v;
+                t.id = id;
+                t.addEventListener('load', xEmbedScript);
+                s = d.getElementsByTagName(e)[0];
+                s.parentNode.insertBefore(t, s);
+            }(window, document, 'script', 'https://cdn.orderonline.id/js/vendor/jquery.min.js', 'oo-embed-jquery');
+            } else {
+                xEmbedScript();
+            }
+        } catch (e) {
+            xLogError(e);
+            throw e;
+        }
+    </script>
+
+    <script>
+        feather.replace();
+    </script>
+<script src="https://huggingface.co/deepsite/deepsite-badge.js"></script>
+</body>
+</html>
